@@ -1,0 +1,8 @@
+{"name":"project-01",
+"version":"1.0.0",
+"description":"",
+"main":"index",
+"scripts":
+{"start":"node index.js"},
+"dependencies":
+{"express":"^5.1.0"}}
